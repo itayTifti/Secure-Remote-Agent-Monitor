@@ -1,0 +1,55 @@
+pycache/
+*.py[cod]
+*$py.class
+
+C extensions
+
+*.so
+
+Virtual environments
+
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+IDEs & Editors
+
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+Logs & local runtime artifacts
+
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+Secrets, keys & certificates (never commit private keys or credentials)
+
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.json
+.secrets/
+
+Build / packaging / test / OS artifacts
+
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
